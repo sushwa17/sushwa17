@@ -1,72 +1,93 @@
-![Banner](https://share.google/NUTONDVplhP8FNZyk)
+# Hey, I'm Sushwanth Pirakala 👋
 
-   # 👋 Hey, I'm **Sushwanth**
-### 🧠 AI Enthusiast | Full-Stack Developer | Creative Desigener
-### 🎓 Integrated MTech in AI @ VIT Bhopal
+### 🤖 AI Engineer | Machine Learning Enthusiast | Developer
 
-A passionate builder who loves coding, designing, and turning ideas into real-world projects.
-Quick learner, strong grasping power, and always excited to experiment with new technologies.
+I'm an aspiring AI Engineer passionate about building intelligent systems that solve real-world problems. I enjoy exploring Artificial Intelligence, Machine Learning, and Full-Stack Development while turning ideas into practical applications.
 
----
-
-## 🚀 **Tech Stack**
-
-### 💻 **Languages**
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white)
-![Python](https://img.shields.io/badge/Python-%2314354C.svg?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-
-### 🌐 **Web Development**
-![HTML](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-
-### 🧩 **Frameworks & Tools**
-![Flask](https://img.shields.io/badge/Flask-000000.svg?style=for-the-badge&logo=flask&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=canva&logoColor=white)
+🎓 Integrated M.Tech in Artificial Intelligence  
+🏫 VIT Bhopal University  
+🌱 Exploring AI, Machine Learning, Generative AI & Agentic AI  
+🚀 Building projects that combine intelligence, technology, and real-world impact.
 
 ---
 
-## 🔥 **Featured Projects**
+### 🧠 About Me
 
-### 🎬 **Movie Recommendation System (Flask + ML)**
-A production-ready recommendation engine using similarity matrix, complete with UI and dataset integration.
-
-👉 **Repository:** *(add when uploaded)*
-
----
-
-### 🤖 **AI Agent – Task Automation Bot**
-An AI-powered agent that performs automated tasks, decision-making, and workflow execution.
-
-👉 **Repository:** *(add when uploaded)*
+- 🤖 Interested in Artificial Intelligence and intelligent automation.
+- 💻 Exploring Machine Learning, Deep Learning, and AI-powered applications.
+- 🌾 Building **VillageNova**, an AI-powered rural intelligence platform.
+- 🎨 Interested in UI/UX Design and creating meaningful user experiences.
+- 🔍 Love experimenting with new technologies and solving problems.
+- 📈 Always learning, building, and improving.
 
 ---
 
-## 📊 **GitHub Stats**
+### ⚡ Tech Stack
 
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=sushwanth&show_icons=true&theme=radical" alt="Sushwanth's GitHub stats" />
-</p>
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sushwanth&layout=compact&theme=radical" alt="Top Languages" />
-</p>
+**Programming Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+
+**AI & Machine Learning**
+
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge)
+![Artificial Intelligence](https://img.shields.io/badge/Artificial_Intelligence-412991?style=for-the-badge)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+
+**Development & Design**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
 
 ---
 
-## 🏆 **Achievements**
-<p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=sushwanth&theme=radical" alt="Sushwanth's Trophies" />
-</p>
+### 🚀 Featured Project
+
+#### 🌾 VillageNova | AI-Powered Rural Intelligence Platform
+
+An initiative focused on bringing AI-powered intelligence to rural communities.
+
+- AI-driven agricultural assistance.
+- Crop recommendations and farming insights.
+- Livestock and irrigation support.
+- Rural community updates and public services.
+- Intelligent assistance for village development.
+
+🔗 **Repository:** [VillageNova](https://github.com/sushwa17/VillageNova)
 
 ---
 
-## 🌍 **Connect with Me**
-[LinkedIn](#) • [Instagram](#) • [Portfolio](#)
+### 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sushwa17&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sushwa17&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
-### ⭐ *“Learning, building, improving — every single day.”*
+### 🎯 Current Focus
+
+- Building practical AI and ML projects.
+- Exploring Generative AI and Agentic AI.
+- Strengthening Data Structures and Algorithms.
+- Developing AI-powered real-world solutions.
+- Learning and experimenting with emerging technologies.
+
+---
+
+### 🤝 Let's Connect
+
+I'm always interested in connecting with developers, AI enthusiasts, designers, and innovators.
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sushwa17)
+
+---
+
+*"Building intelligence. Creating impact. Engineering the future."* 🚀
 
