@@ -1,114 +1,65 @@
-# 🕹️ SUSHWANTH.EXE
+# SUSHWANTH PIRAKALA
 
 <div align="center">
 
-```text
-╔══════════════════════════════════════════════╗
-║                                              ║
-║       WELCOME TO MY DIGITAL UNIVERSE         ║
-║                                              ║
-║            PLAYER 001: SUSHWANTH             ║
-║                                              ║
-║       [ AI ENGINEER IN DEVELOPMENT ]        ║
-║                                              ║
-║             PRESS START TO EXPLORE          ║
-║                                              ║
-╚══════════════════════════════════════════════╝
-```
+# ENGINEERING<br/>INTELLIGENCE.
 
-<img src="https://readme-typing-svg.demolab.com?font=VT323&size=28&duration=2500&pause=800&color=75D481&center=true&vCenter=true&width=500&lines=HELLO%2C+WORLD!;I+BUILD+INTELLIGENT+SYSTEMS.;I+TURN+IDEAS+INTO+REALITY.;WELCOME+TO+MY+UNIVERSE." />
+**AI ENGINEER / DEVELOPER / CREATIVE TECHNOLOGIST**
+
+[ GITHUB ](https://github.com/sushwa17) · INDIA · VIT BHOPAL
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=171717&height=5&section=header" width="100%"/>
+
+</div>
+
+## 001 / THE OPERATOR
+
+I'm Sushwanth, an Integrated M.Tech AI student at VIT Bhopal, exploring the intersection of artificial intelligence, software engineering and creative technology.
+
+I build systems, experiment with emerging technologies and turn ideas into functional products.
+
+**CURRENT INTERESTS**
+
+- Artificial Intelligence & Machine Learning
+- Generative AI & Agentic Systems
+- Full-Stack Engineering
+- Human-Centered Design
+
+## 002 / TECHNICAL INFRASTRUCTURE
+
+| DOMAIN | TECHNOLOGIES |
+|---|---|
+| Languages | Python, Java, C |
+| AI / ML | PyTorch, TensorFlow, Scikit-learn |
+| Data | NumPy, Pandas |
+| Development | Git, GitHub, HTML, CSS, JavaScript |
+| Design | Figma, Canva |
+
+## 003 / SELECTED WORK
+
+### VILLAGENOVA
+**RURAL INTELLIGENCE / AI SYSTEMS**
+
+An AI-powered platform exploring intelligent agricultural assistance, livestock support, irrigation intelligence and rural community services.
+
+[VIEW PROJECT ↗](https://github.com/sushwa17/VillageNova)
+
+## 004 / SYSTEM METRICS
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=sushwa17&show_icons=true&theme=dark&hide_border=true&bg_color=171717&title_color=ff4b4b&icon_color=ff4b4b"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sushwa17&layout=compact&theme=dark&hide_border=true&bg_color=171717&title_color=ff4b4b"/>
 
 </div>
 
 ---
 
-## 🎮 CHARACTER SELECT
-
-```text
-PLAYER NAME    : Sushwanth Pirakala
-CHARACTER      : AI Engineer
-UNIVERSITY     : VIT Bhopal
-CLASS          : Integrated M.Tech - AI
-REGION         : India
-
-SPECIAL ABILITIES:
-  > Machine Learning
-  > Artificial Intelligence
-  > Creative Problem Solving
-  > UI/UX Exploration
-  > Building Real-world Applications
-```
-
-## 📜 QUEST LOG
-
-| Quest | Status |
-|---|---|
-| Learn Artificial Intelligence | 🟢 Active |
-| Master Machine Learning | 🟡 In Progress |
-| Explore Generative AI | 🟡 In Progress |
-| Build Intelligent Agents | 🟡 In Progress |
-| Create Something Impactful | 🔄 Ongoing |
-
-## 🧰 INVENTORY / TECH STACK
-
-**Weapons & Tools**
-
-![Python](https://skillicons.dev/icons?i=python,java,c)
-![AI](https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn)
-![Development](https://skillicons.dev/icons?i=git,github,vscode,html,css,js)
-![Design](https://skillicons.dev/icons?i=figma,canva)
-
-## 🏗️ WORLD BUILDING / PROJECTS
-
-### 🌾 VILLAGENOVA
-
-```text
-TYPE       : AI-powered rural intelligence
-MISSION    : Empower rural communities
-TECH       : Artificial Intelligence
-STATUS     : UNDER DEVELOPMENT
-```
-
-A digital platform designed to bring intelligent solutions to agriculture, livestock, irrigation and rural community services.
-
-[ OPEN PROJECT ↗](https://github.com/sushwa17/VillageNova)
-
-## 📊 PLAYER STATISTICS
-
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=sushwa17&show_icons=true&theme=gruvbox&hide_border=true" width="48%"/>
+**LESS TALK. MORE BUILDING.**
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sushwa17&layout=compact&theme=gruvbox&hide_border=true" width="48%"/>
-
-<img src="https://streak-stats.demolab.com?user=sushwa17&theme=gruvbox&hide_border=true" width="75%"/>
-
-</div>
-
-## 🪐 CURRENT LOCATION
-
-```text
-PLANET : EARTH
-MISSION: ENGINEERING THE FUTURE
-MODE   : LEARNING + BUILDING
-NEXT   : UNKNOWN
-```
-
-<div align="center">
-
-```text
- ___________________________________________
-|                                           |
-|    THANKS FOR VISITING MY WORLD!          |
-|                                           |
-|    KEEP EXPLORING. KEEP CREATING.         |
-|                                           |
-|             GAME NOT OVER...              |
-|___________________________________________|
-```
-
-**[ GITHUB ](https://github.com/sushwa17)**
-
-*Every great invention starts with a curious mind.*
+`© SUSHWANTH / ALWAYS IN DEVELOPMENT`
 
 </div>
