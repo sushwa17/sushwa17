@@ -1,0 +1,199 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="100%" role="img" aria-label="AI Engineer Pit-Wall Telemetry Console - Sushwanth Pirakala">
+  <defs>
+    <linearGradient id="panelBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B0F1C"/>
+      <stop offset="100%" stop-color="#070A12"/>
+    </linearGradient>
+    <linearGradient id="traceFillCyan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#00F0FF" stop-opacity="0.0"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace; font-weight: 700; }
+    .trace-cyan {
+      stroke-dasharray: 520;
+      stroke-dashoffset: 520;
+      animation: drawTrace 3.6s ease-in-out infinite alternate;
+    }
+    .trace-red {
+      stroke-dasharray: 520;
+      stroke-dashoffset: 520;
+      animation: drawTrace 3.6s ease-in-out infinite alternate 0.3s;
+    }
+    .bar-pulse { animation: blinkSeg 0.9s steps(2) infinite; }
+    .gear-pulse { animation: gearGlow 1.4s ease-in-out infinite; }
+    .scanline { animation: scanMove 4s linear infinite; }
+
+    @keyframes drawTrace {
+      0%   { stroke-dashoffset: 480; }
+      100% { stroke-dashoffset: 0; }
+    }
+    @keyframes blinkSeg {
+      0%, 50%   { opacity: 1; }
+      51%, 100% { opacity: 0.3; }
+    }
+    @keyframes gearGlow {
+      0%, 100% { fill: #00F0FF; }
+      50%      { fill: #00FF66; }
+    }
+    @keyframes scanMove {
+      from { transform: translateX(0); }
+      to   { transform: translateX(350px); }
+    }
+  </style>
+
+  <rect x="0" y="0" width="1200" height="340" rx="12" fill="#060810" stroke="#1E2842" stroke-width="2"/>
+
+  <!-- PANEL 1: STEERING & CHASSIS SPEC -->
+  <rect x="18" y="18" width="368" height="304" rx="8" fill="url(#panelBg)" stroke="#202B46"/>
+  <rect x="18" y="18" width="368" height="30" rx="8" fill="#11182C"/>
+  <rect x="18" y="46" width="368" height="2" fill="#FF1E38"/>
+  <text x="32" y="38" fill="#FFFFFF" font-size="11.5" class="mono">01 // COCKPIT UNIT — SP-17</text>
+  <text x="372" y="38" text-anchor="end" fill="#FF1E38" font-size="10.5" class="mono">LIVE ECU</text>
+
+  <!-- Pixel Art F1 Steering Wheel + OLED Screen -->
+  <path d="M52,68h104v4h-104zM44,72h8v4h-8zM156,72h8v4h-8zM40,76h4v4h-4zM52,76h8v4h-8zM132,76h8v4h-8zM164,76h4v4h-4zM36,80h4v4h-4zM48,80h4v4h-4zM140,80h4v4h-4zM168,80h4v4h-4zM36,84h4v4h-4zM44,84h8v4h-8zM140,84h8v4h-8zM168,84h4v4h-4zM36,88h4v4h-4zM44,88h4v4h-4zM144,88h4v4h-4zM168,88h4v4h-4zM36,92h4v4h-4zM44,92h4v4h-4zM144,92h4v4h-4zM168,92h4v4h-4zM36,96h4v4h-4zM44,96h8v4h-8zM140,96h8v4h-8zM168,96h4v4h-4zM36,100h4v4h-4zM48,100h96v4h-96zM168,100h4v4h-4zM36,104h4v4h-4zM56,104h4v4h-4zM68,104h4v4h-4zM120,104h4v4h-4zM132,104h4v4h-4zM168,104h4v4h-4zM36,108h4v4h-4zM56,108h4v4h-4zM68,108h4v4h-4zM120,108h4v4h-4zM132,108h4v4h-4zM168,108h4v4h-4zM36,112h4v4h-4zM56,112h16v4h-16zM120,112h16v4h-16zM168,112h4v4h-4zM36,116h4v4h-4zM52,116h24v4h-24zM116,116h24v4h-24zM168,116h4v4h-4zM40,120h4v4h-4zM52,120h4v4h-4zM72,120h8v4h-8zM92,120h8v4h-8zM112,120h8v4h-8zM136,120h4v4h-4zM164,120h4v4h-4zM40,124h4v4h-4zM52,124h4v4h-4zM76,124h40v4h-40zM136,124h4v4h-4zM164,124h4v4h-4zM44,128h12v4h-12zM84,128h24v4h-24zM136,128h28v4h-28z" fill="#161B2B" shape-rendering="crispEdges"/>
+<path d="M52,72h104v4h-104zM44,76h8v4h-8zM140,76h24v4h-24zM40,80h8v4h-8zM144,80h24v4h-24zM40,84h4v4h-4zM148,84h20v4h-20zM40,88h4v4h-4zM148,88h20v4h-20zM40,92h4v4h-4zM148,92h20v4h-20zM40,96h4v4h-4zM148,96h20v4h-20zM40,100h8v4h-8zM144,100h24v4h-24zM40,104h16v4h-16zM72,104h16v4h-16zM104,104h16v4h-16zM136,104h32v4h-32zM40,108h16v4h-16zM72,108h16v4h-16zM104,108h16v4h-16zM136,108h32v4h-32zM40,112h16v4h-16zM72,112h48v4h-48zM136,112h32v4h-32zM40,116h12v4h-12zM76,116h16v4h-16zM100,116h16v4h-16zM140,116h28v4h-28zM44,120h8v4h-8zM80,120h12v4h-12zM100,120h12v4h-12zM140,120h24v4h-24zM44,124h8v4h-8zM140,124h24v4h-24z" fill="#2A334D" shape-rendering="crispEdges"/>
+<path d="M60,76h32v4h-32zM92,116h4v4h-4z" fill="#00FF66" shape-rendering="crispEdges"/>
+<path d="M92,76h20v4h-20zM60,104h8v4h-8zM60,108h8v4h-8z" fill="#FF1E38" shape-rendering="crispEdges"/>
+<path d="M112,76h20v4h-20zM96,116h4v4h-4z" fill="#B829FF" shape-rendering="crispEdges"/>
+<path d="M52,80h88v4h-88zM52,84h88v4h-88zM48,88h96v4h-96zM48,92h96v4h-96zM52,96h88v4h-88z" fill="#090C15" shape-rendering="crispEdges"/>
+<path d="M88,104h16v4h-16zM88,108h16v4h-16z" fill="#FFD60A" shape-rendering="crispEdges"/>
+<path d="M124,104h8v4h-8zM124,108h8v4h-8z" fill="#00F0FF" shape-rendering="crispEdges"/>
+  <text x="104" y="96" text-anchor="middle" font-size="11" class="mono gear-pulse">G8 • 342</text>
+
+  <!-- Live ECU Mini Gauges next to Steering Wheel -->
+  <rect x="186" y="64" width="184" height="74" rx="5" fill="#090D18" stroke="#1F2B46"/>
+  <text x="198" y="83" fill="#7D8CA8" font-size="10" class="mono">ENGINE MODE :</text>
+  <text x="284" y="83" fill="#00FF66" font-size="10" class="mono">OVERTAKE</text>
+  <text x="198" y="104" fill="#7D8CA8" font-size="10" class="mono">ERS DEPLOY  :</text>
+  <text x="284" y="104" fill="#00F0FF" font-size="10" class="mono">99.4% GPU</text>
+  <text x="198" y="125" fill="#7D8CA8" font-size="10" class="mono">SUPERLICENSE:</text>
+  <text x="284" y="125" fill="#FFD60A" font-size="10" class="mono">PIR #17</text>
+
+  <!-- Driver & Power Unit Specs -->
+  <rect x="34" y="152" width="336" height="154" rx="6" fill="#090D18" stroke="#1B243B"/>
+  <text x="48" y="176" fill="#7D8CA8" font-size="10.5" class="mono">DRIVER      :</text>
+  <text x="148" y="176" fill="#F4F7FF" font-size="10.5" class="mono">Sushwanth Pirakala (#17)</text>
+
+  <text x="48" y="200" fill="#7D8CA8" font-size="10.5" class="mono">CONSTRUCTOR :</text>
+  <text x="148" y="200" fill="#00F0FF" font-size="10.5" class="mono">VIT Bhopal • M.Tech AI</text>
+
+  <text x="48" y="224" fill="#7D8CA8" font-size="10.5" class="mono">MGU-K CORE  :</text>
+  <text x="148" y="224" fill="#B829FF" font-size="10.5" class="mono">Multi-Agent Orchestration</text>
+
+  <text x="48" y="248" fill="#7D8CA8" font-size="10.5" class="mono">MGU-H CORE  :</text>
+  <text x="148" y="248" fill="#FFD60A" font-size="10.5" class="mono">Deep Learning, NLP &amp; CV</text>
+
+  <text x="48" y="272" fill="#7D8CA8" font-size="10.5" class="mono">AERO SPEC   :</text>
+  <text x="148" y="272" fill="#00FF66" font-size="10.5" class="mono">Human-Centered UX Design</text>
+
+  <text x="48" y="295" fill="#7D8CA8" font-size="10.5" class="mono">PIT RADIO   :</text>
+  <text x="148" y="295" fill="#FF6B7E" font-size="10.5" class="mono">sushwa17@gmail.com</text>
+
+  <!-- PANEL 2: LIVE NEURAL TELEMETRY OSCILLOSCOPE -->
+  <rect x="402" y="18" width="396" height="304" rx="8" fill="url(#panelBg)" stroke="#202B46"/>
+  <rect x="402" y="18" width="396" height="30" rx="8" fill="#11182C"/>
+  <rect x="402" y="46" width="396" height="2" fill="#00F0FF"/>
+  <text x="416" y="38" fill="#FFFFFF" font-size="11.5" class="mono">02 // MODEL CONVERGENCE TRACE</text>
+  <text x="784" y="38" text-anchor="end" fill="#00F0FF" font-size="10.5" class="mono">EPOCH 170</text>
+
+  <rect x="418" y="62" width="364" height="174" rx="4" fill="#070A13" stroke="#1A233A"/>
+  <g stroke="#151E33" stroke-width="1">
+    <line x1="418" y1="96"  x2="782" y2="96"/>
+    <line x1="418" y1="130" x2="782" y2="130"/>
+    <line x1="418" y1="164" x2="782" y2="164"/>
+    <line x1="418" y1="198" x2="782" y2="198"/>
+    <line x1="490" y1="62"  x2="490" y2="236"/>
+    <line x1="562" y1="62"  x2="562" y2="236"/>
+    <line x1="634" y1="62"  x2="634" y2="236"/>
+    <line x1="706" y1="62"  x2="706" y2="236"/>
+  </g>
+
+  <rect x="422" y="63" width="2" height="172" fill="#00F0FF" opacity="0.28" class="scanline"/>
+
+  <polygon points="424,218 468,196 512,170 556,148 600,118 644,104 688,88 732,80 774,74 774,230 424,230" fill="url(#traceFillCyan)"/>
+  <polyline points="424,218 468,196 512,170 556,148 600,118 644,104 688,88 732,80 774,74"
+            fill="none" stroke="#00F0FF" stroke-width="3" class="trace-cyan"/>
+
+  <polyline points="424,82 468,118 512,146 556,172 600,192 644,205 688,214 732,219 774,222"
+            fill="none" stroke="#FF1E38" stroke-width="2.5" class="trace-red"/>
+
+  <rect x="428" y="70" width="8" height="8" fill="#00F0FF"/>
+  <text x="442" y="78" fill="#00F0FF" font-size="9.5" class="mono">F1-SCORE / RPM: 98.4%</text>
+  <rect x="616" y="70" width="8" height="8" fill="#FF1E38"/>
+  <text x="630" y="78" fill="#FF6B7E" font-size="9.5" class="mono">LOSS GRAD: 0.014</text>
+
+  <rect x="418" y="248" width="114" height="58" rx="5" fill="#0B1020" stroke="#B829FF" stroke-opacity="0.5"/>
+  <text x="475" y="268" text-anchor="middle" fill="#B829FF" font-size="10" class="mono">AGENTS BUILT</text>
+  <text x="475" y="292" text-anchor="middle" fill="#FFFFFF" font-size="16" class="mono">09+ DOMAINS</text>
+
+  <rect x="543" y="248" width="114" height="58" rx="5" fill="#0B1020" stroke="#00F0FF" stroke-opacity="0.5"/>
+  <text x="600" y="268" text-anchor="middle" fill="#00F0FF" font-size="10" class="mono">DATASET SCALE</text>
+  <text x="600" y="292" text-anchor="middle" fill="#FFFFFF" font-size="16" class="mono">32M+ ROWS</text>
+
+  <rect x="668" y="248" width="114" height="58" rx="5" fill="#0B1020" stroke="#00FF66" stroke-opacity="0.5"/>
+  <text x="725" y="268" text-anchor="middle" fill="#00FF66" font-size="10" class="mono">UX × AI FOCUS</text>
+  <text x="725" y="292" text-anchor="middle" fill="#FFFFFF" font-size="16" class="mono">100% HUMAN</text>
+
+  <!-- PANEL 3: PIRELLI TYRE COMPOUND SKILL MATRIX -->
+  <rect x="814" y="18" width="368" height="304" rx="8" fill="url(#panelBg)" stroke="#202B46"/>
+  <rect x="814" y="18" width="368" height="30" rx="8" fill="#11182C"/>
+  <rect x="814" y="46" width="368" height="2" fill="#B829FF"/>
+  <text x="828" y="38" fill="#FFFFFF" font-size="11.5" class="mono">03 // TYRE STRATEGY (ARSENAL)</text>
+  <text x="1168" y="38" text-anchor="end" fill="#B829FF" font-size="10.5" class="mono">C1–C5</text>
+
+  
+      <g>
+        <rect x="838" y="68" width="14" height="14" rx="3" fill="#161924" stroke="#FF2A44" stroke-width="2.5"/>
+        <rect x="843" y="73" width="4" height="4" fill="#FF2A44" shape-rendering="crispEdges"/>
+        <text x="860" y="79" fill="#FF2A44" font-size="10.5" class="mono">C5 SOFT</text>
+        <text x="932" y="79" fill="#E6EEFF" font-size="10.5" class="mono">AGENTIC AI &amp; LLMs</text>
+        <text x="1138" y="79" text-anchor="end" fill="#FF2A44" font-size="10.5" class="mono">92%</text>
+        <path d="M838,88h11v10h-11zM853,88h11v10h-11zM868,88h11v10h-11zM883,88h11v10h-11zM898,88h11v10h-11zM913,88h11v10h-11zM928,88h11v10h-11zM943,88h11v10h-11zM958,88h11v10h-11zM973,88h11v10h-11zM988,88h11v10h-11zM1003,88h11v10h-11zM1018,88h11v10h-11zM1033,88h11v10h-11zM1048,88h11v10h-11zM1063,88h11v10h-11zM1078,88h11v10h-11z" fill="#FF2A44" shape-rendering="crispEdges"/>
+        <path d="M1108,88h11v10h-11zM1123,88h11v10h-11z" fill="#182034" shape-rendering="crispEdges"/>
+        <rect x="1093" y="88" width="11" height="10" fill="#FF2A44" class="bar-pulse" shape-rendering="crispEdges"/>
+      </g>
+      <g>
+        <rect x="838" y="118" width="14" height="14" rx="3" fill="#161924" stroke="#B829FF" stroke-width="2.5"/>
+        <rect x="843" y="123" width="4" height="4" fill="#B829FF" shape-rendering="crispEdges"/>
+        <text x="860" y="129" fill="#B829FF" font-size="10.5" class="mono">C4 ULTRA</text>
+        <text x="932" y="129" fill="#E6EEFF" font-size="10.5" class="mono">PYTHON / PYTORCH / TF</text>
+        <text x="1138" y="129" text-anchor="end" fill="#B829FF" font-size="10.5" class="mono">88%</text>
+        <path d="M838,138h11v10h-11zM853,138h11v10h-11zM868,138h11v10h-11zM883,138h11v10h-11zM898,138h11v10h-11zM913,138h11v10h-11zM928,138h11v10h-11zM943,138h11v10h-11zM958,138h11v10h-11zM973,138h11v10h-11zM988,138h11v10h-11zM1003,138h11v10h-11zM1018,138h11v10h-11zM1033,138h11v10h-11zM1048,138h11v10h-11zM1063,138h11v10h-11zM1078,138h11v10h-11z" fill="#B829FF" shape-rendering="crispEdges"/>
+        <path d="M1108,138h11v10h-11zM1123,138h11v10h-11z" fill="#182034" shape-rendering="crispEdges"/>
+        <rect x="1093" y="138" width="11" height="10" fill="#B829FF" class="bar-pulse" shape-rendering="crispEdges"/>
+      </g>
+      <g>
+        <rect x="838" y="168" width="14" height="14" rx="3" fill="#161924" stroke="#FFD60A" stroke-width="2.5"/>
+        <rect x="843" y="173" width="4" height="4" fill="#FFD60A" shape-rendering="crispEdges"/>
+        <text x="860" y="179" fill="#FFD60A" font-size="10.5" class="mono">C3 MED</text>
+        <text x="932" y="179" fill="#E6EEFF" font-size="10.5" class="mono">ML, NLP &amp; COMP VISION</text>
+        <text x="1138" y="179" text-anchor="end" fill="#FFD60A" font-size="10.5" class="mono">80%</text>
+        <path d="M838,188h11v10h-11zM853,188h11v10h-11zM868,188h11v10h-11zM883,188h11v10h-11zM898,188h11v10h-11zM913,188h11v10h-11zM928,188h11v10h-11zM943,188h11v10h-11zM958,188h11v10h-11zM973,188h11v10h-11zM988,188h11v10h-11zM1003,188h11v10h-11zM1018,188h11v10h-11zM1033,188h11v10h-11zM1048,188h11v10h-11z" fill="#FFD60A" shape-rendering="crispEdges"/>
+        <path d="M1078,188h11v10h-11zM1093,188h11v10h-11zM1108,188h11v10h-11zM1123,188h11v10h-11z" fill="#182034" shape-rendering="crispEdges"/>
+        <rect x="1063" y="188" width="11" height="10" fill="#FFD60A" class="bar-pulse" shape-rendering="crispEdges"/>
+      </g>
+      <g>
+        <rect x="838" y="218" width="14" height="14" rx="3" fill="#161924" stroke="#00F0FF" stroke-width="2.5"/>
+        <rect x="843" y="223" width="4" height="4" fill="#00F0FF" shape-rendering="crispEdges"/>
+        <text x="860" y="229" fill="#00F0FF" font-size="10.5" class="mono">WET SPEC</text>
+        <text x="932" y="229" fill="#E6EEFF" font-size="10.5" class="mono">FASTAPI, FLASK &amp; LINUX</text>
+        <text x="1138" y="229" text-anchor="end" fill="#00F0FF" font-size="10.5" class="mono">82%</text>
+        <path d="M838,238h11v10h-11zM853,238h11v10h-11zM868,238h11v10h-11zM883,238h11v10h-11zM898,238h11v10h-11zM913,238h11v10h-11zM928,238h11v10h-11zM943,238h11v10h-11zM958,238h11v10h-11zM973,238h11v10h-11zM988,238h11v10h-11zM1003,238h11v10h-11zM1018,238h11v10h-11zM1033,238h11v10h-11zM1048,238h11v10h-11z" fill="#00F0FF" shape-rendering="crispEdges"/>
+        <path d="M1078,238h11v10h-11zM1093,238h11v10h-11zM1108,238h11v10h-11zM1123,238h11v10h-11z" fill="#182034" shape-rendering="crispEdges"/>
+        <rect x="1063" y="238" width="11" height="10" fill="#00F0FF" class="bar-pulse" shape-rendering="crispEdges"/>
+      </g>
+      <g>
+        <rect x="838" y="268" width="14" height="14" rx="3" fill="#161924" stroke="#00FF66" stroke-width="2.5"/>
+        <rect x="843" y="273" width="4" height="4" fill="#00FF66" shape-rendering="crispEdges"/>
+        <text x="860" y="279" fill="#00FF66" font-size="10.5" class="mono">INT AERO</text>
+        <text x="932" y="279" fill="#E6EEFF" font-size="10.5" class="mono">FIGMA &amp; HUMAN-AI UX</text>
+        <text x="1138" y="279" text-anchor="end" fill="#00FF66" font-size="10.5" class="mono">85%</text>
+        <path d="M838,288h11v10h-11zM853,288h11v10h-11zM868,288h11v10h-11zM883,288h11v10h-11zM898,288h11v10h-11zM913,288h11v10h-11zM928,288h11v10h-11zM943,288h11v10h-11zM958,288h11v10h-11zM973,288h11v10h-11zM988,288h11v10h-11zM1003,288h11v10h-11zM1018,288h11v10h-11zM1033,288h11v10h-11zM1048,288h11v10h-11zM1063,288h11v10h-11z" fill="#00FF66" shape-rendering="crispEdges"/>
+        <path d="M1093,288h11v10h-11zM1108,288h11v10h-11zM1123,288h11v10h-11z" fill="#182034" shape-rendering="crispEdges"/>
+        <rect x="1078" y="288" width="11" height="10" fill="#00FF66" class="bar-pulse" shape-rendering="crispEdges"/>
+      </g>
+</svg>
