@@ -1,93 +1,134 @@
-# Hey, I'm Sushwanth Pirakala 👋
+<!--
+    ███████╗██╗   ██╗███████╗██╗  ██╗██╗    ██╗ █████╗
+    ██╔════╝██║   ██║██╔════╝██║  ██║██║    ██║██╔══██╗
+    ███████╗██║   ██║███████╗███████║██║ █╗ ██║███████║
+    ╚════██║██║   ██║╚════██║██╔══██║██║███╗██║██╔══██║
+    ███████║╚██████╔╝███████║██║  ██║╚███╔███╔╝██║  ██║
+    ╚══════╝ ╚═════╝ ╚══════╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝
+-->
 
-### 🤖 AI Engineer | Machine Learning Enthusiast | Developer
+<div align="center">
 
-I'm an aspiring AI Engineer passionate about building intelligent systems that solve real-world problems. I enjoy exploring Artificial Intelligence, Machine Learning, and Full-Stack Development while turning ideas into practical applications.
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:08001f,50:32106e,100:00e5ff&text=SUSHWANTH%20PIRAKALA&fontColor=ffffff&fontSize=42&fontAlignY=45&animation=fadeIn&stroke=00e5ff&strokeWidth=1" width="100%"/>
 
-🎓 Integrated M.Tech in Artificial Intelligence  
-🏫 VIT Bhopal University  
-🌱 Exploring AI, Machine Learning, Generative AI & Agentic AI  
-🚀 Building projects that combine intelligence, technology, and real-world impact.
+### `> AI ENGINEER.exe`
 
----
+**Building Intelligence. Exploring the Unknown.**
 
-### 🧠 About Me
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2500&pause=800&color=00E5FF&center=true&vCenter=true&width=550&lines=Artificial+Intelligence+%7C+Machine+Learning;Building+AI-powered+Real+World+Solutions;Exploring+Generative+AI+%26+Agentic+AI;Turning+Ideas+Into+Intelligent+Systems" />
 
-- 🤖 Interested in Artificial Intelligence and intelligent automation.
-- 💻 Exploring Machine Learning, Deep Learning, and AI-powered applications.
-- 🌾 Building **VillageNova**, an AI-powered rural intelligence platform.
-- 🎨 Interested in UI/UX Design and creating meaningful user experiences.
-- 🔍 Love experimenting with new technologies and solving problems.
-- 📈 Always learning, building, and improving.
+<br/>
 
----
+[![GitHub](https://img.shields.io/badge/GITHUB-08001f?style=for-the-badge&logo=github&logoColor=00e5ff)](https://github.com/sushwa17)
+[![Profile Views](https://komarev.com/ghpvc/?username=sushwa17&style=for-the-badge&color=32106e&label=PROFILE+VISITORS)](https://github.com/sushwa17)
 
-### ⚡ Tech Stack
-
-**Programming Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-
-**AI & Machine Learning**
-
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge)
-![Artificial Intelligence](https://img.shields.io/badge/Artificial_Intelligence-412991?style=for-the-badge)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-
-**Development & Design**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
+</div>
 
 ---
 
-### 🚀 Featured Project
+<img align="right" width="180" src="https://media.giphy.com/media/78XCFBGOlS6keY1Bil/giphy.gif" />
 
-#### 🌾 VillageNova | AI-Powered Rural Intelligence Platform
+## `01 // PLAYER PROFILE`
 
-An initiative focused on bringing AI-powered intelligence to rural communities.
+```yaml
+NAME: Sushwanth Pirakala
+CLASS: AI Engineer
+UNIVERSITY: VIT Bhopal
+DEGREE: Integrated M.Tech - AI
+LOCATION: India
 
-- AI-driven agricultural assistance.
-- Crop recommendations and farming insights.
-- Livestock and irrigation support.
-- Rural community updates and public services.
-- Intelligent assistance for village development.
+CURRENT_MISSION:
+  - Artificial Intelligence
+  - Machine Learning
+  - Generative AI
+  - Agentic AI
+  - Full Stack Development
 
-🔗 **Repository:** [VillageNova](https://github.com/sushwa17/VillageNova)
+STATUS: Building the future...
+```
+
+<br clear="right"/>
+
+## `02 // TECH ARSENAL`
+
+**LANGUAGES**
+
+![Python](https://skillicons.dev/icons?i=python,java,c)
+
+**AI / DATA SCIENCE**
+
+![AI](https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn)
+
+![Data](https://skillicons.dev/icons?i=numpy,pandas)
+
+**DEVELOPMENT / DESIGN**
+
+![Tools](https://skillicons.dev/icons?i=git,github,vscode,figma,html,css,js)
+
+*Continuously upgrading my tech arsenal.*
 
 ---
 
-### 📊 GitHub Statistics
+## `03 // ACTIVE MISSIONS`
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sushwa17&show_icons=true&theme=tokyonight&hide_border=true)
+### 🌾 VILLAGENOVA
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sushwa17&layout=compact&theme=tokyonight&hide_border=true)
+`AI × AGRICULTURE × RURAL INTELLIGENCE`
 
----
+An AI-powered rural intelligence platform designed to bring smart digital solutions to village communities.
 
-### 🎯 Current Focus
+- 🌱 Intelligent agricultural assistance
+- 🐄 Livestock and cattle support
+- 💧 Irrigation intelligence
+- 🏡 Rural community updates
+- 🤖 AI-powered assistance
 
-- Building practical AI and ML projects.
-- Exploring Generative AI and Agentic AI.
-- Strengthening Data Structures and Algorithms.
-- Developing AI-powered real-world solutions.
-- Learning and experimenting with emerging technologies.
-
----
-
-### 🤝 Let's Connect
-
-I'm always interested in connecting with developers, AI enthusiasts, designers, and innovators.
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sushwa17)
+[<img src="https://img.shields.io/badge/EXPLORE_PROJECT-00e5ff?style=for-the-badge&logo=github&logoColor=black" />](https://github.com/sushwa17/VillageNova)
 
 ---
 
-*"Building intelligence. Creating impact. Engineering the future."* 🚀
+## `04 // GITHUB SYSTEM STATS`
 
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sushwa17&show_icons=true&theme=tokyonight&hide_border=true&bg_color=08001f&title_color=00e5ff&icon_color=bd93f9&text_color=ffffff"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sushwa17&layout=compact&theme=tokyonight&hide_border=true&bg_color=08001f&title_color=00e5ff&text_color=ffffff"/>
+
+<img width="80%" src="https://streak-stats.demolab.com?user=sushwa17&theme=tokyonight&hide_border=true&background=08001f&ring=00e5ff&fire=bd93f9&currStreakLabel=00e5ff"/>
+
+</div>
+
+---
+
+## `05 // ACHIEVEMENT UNLOCKED`
+
+```text
+[✓] Started the AI Engineering journey
+[✓] Building VillageNova
+[✓] Exploring Machine Learning
+[✓] Exploring UI/UX and creative development
+[>] Mastering Generative AI
+[>] Building intelligent autonomous agents
+[?] Next big innovation: UNKNOWN
+```
+
+---
+
+## `06 // CONNECT TO PLAYER`
+
+<div align="center">
+
+**Have an interesting idea? Let's build something extraordinary.**
+
+[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github)](https://github.com/sushwa17)
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:32106e,100:00e5ff&height=100&section=footer"/>
+
+### `SYSTEM STATUS: ONLINE`
+
+*Crafted with curiosity and a little bit of futuristic energy.*
+
+</div>
